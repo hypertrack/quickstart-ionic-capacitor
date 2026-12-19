@@ -1,29 +1,5 @@
-## Install global dependencies
+# Contributing
 
-The base requirements are [Node](https://nodejs.org/en/) v8.6.0 or later, and NPM version 5.6.0 or later (which is usually automatically installed with the required version of Node).
+Follow the [setup instructions](README.md) to run the app with the published plugin. To change Android build settings, edit [variables.gradle](android/variables.gradle).
 
-```
-npm install -g @capacitor/core @capacitor/cli
-```
-
-## Build plugin
-
-```bash
-clone the repo git@github.com:hypertrack/sdk-ionic-capacitor.git
-cd sdk-ionic-capacitor/
-npm i
-npm run verify:android
-npm run build
-```
-
-## Add plugin to Ionic app as a local dependency
-
-```bash
-cd ionic-app/
-npm i <local-dir>/sdk-ionic-capacitor
-npx cap sync
-```
-
-### Configuring the build for Android
-
-Change the build config variables defined in `variables.gradle` file
+HyperTrack updates this example with each wrapper release. Please report problems in [the issue tracker](https://github.com/hypertrack/quickstart-ionic-capacitor/issues).
