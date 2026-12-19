@@ -1,7 +1,7 @@
 # Ionic Capacitor Quickstart for HyperTrack SDK
 
 [![GitHub](https://img.shields.io/github/license/hypertrack/quickstart-ionic-capacitor?color=orange)](./LICENSE)
-[![hypertrack-sdk-ionic-capacitor](https://img.shields.io/badge/hypertrack_sdk_ionic_capacitor-4.3.0-brightgreen.svg)](https://github.com/hypertrack/sdk-ionic-capacitor)
+[![hypertrack-sdk-ionic-capacitor](https://img.shields.io/badge/hypertrack_sdk_ionic_capacitor-4.4.0-brightgreen.svg)](https://github.com/hypertrack/sdk-ionic-capacitor)
 
 [HyperTrack](https://www.hypertrack.com/) lets you add live location tracking to your mobile app. Live location is made available along with ongoing activity, tracking controls and tracking outage with reasons. 
 
@@ -17,35 +17,24 @@ For information about how to get started with Ionic Capacitor SDK, please check 
 
 ### Set up the environment
 
-Run
-`npm i -g @ionic/cli`
+Install Node.js 22 and npm. For Android, use JDK 21. The commands below run the Ionic CLI through npm.
 
 [Environment setup](https://capacitorjs.com/docs/getting-started/environment-setup)
 [Getting started with Ionic Capacitor](https://capacitorjs.com/docs/getting-started/with-ionic)
 
-### Clone Quickstart app
-
-### Install Dependencies
-
-#### General Dependencies
-
-Run:
-`npm install`
-
-#### iOS dependencies
-
-Quickstart app uses [CocoaPods](https://cocoapods.org/) dependency manager to install the latest version of the iOS SDK. Using the latest version of CocoaPods is advised.
-
-If you don't have CocoaPods, [install it first](https://guides.cocoapods.org/using/getting-started.html#installation).
+### Clone the quickstart and install dependencies
 
 ```sh
-cd ios/App
-pod install
+git clone https://github.com/hypertrack/quickstart-ionic-capacitor.git
+cd quickstart-ionic-capacitor
+npm ci
 ```
+
+For iOS, [install CocoaPods](https://guides.cocoapods.org/using/getting-started.html#installation) to integrate the plugin and its bundled iOS SDK.
 
 ### Update the publishable key
 
-Insert your HyperTrack publishable key to `const PUBLISHABLE_KEY` in `src/app/home/home.page.ts`
+Replace `Paste_your_publishable_key_here` in [AndroidManifest.xml](android/app/src/main/AndroidManifest.xml) and [Info.plist](ios/App/App/Info.plist) with your HyperTrack publishable key.
 
 ### [Set up silent push notifications](https://hypertrack.com/docs/install-sdk-ionic-capacitor/#set-up-silent-push-notifications)
 
@@ -53,21 +42,9 @@ HyperTrack SDK needs Firebase Cloud Messaging to manage on-device tracking as we
 
 ### Run the app
 
-Run
-```ionic capacitor sync```
+For Android, run `npm exec --yes --package=@ionic/cli@7.2.1 -- ionic capacitor run android`.
 
-#### Android
-
-1. Run
-`ionic capacitor run android` 
-(Android Studio will be opened)
-2. Run the app from Android Studio.
-
-#### iOS
-
-Open the app's workspace file (`/ios/***.xcworkspace`) with Xcode. 
-
-Select your device (SDK requires real device, it won't work using simulator) and hit Run.
+For iOS, run `npm exec --yes --package=@ionic/cli@7.2.1 -- ionic capacitor run ios --no-open`. To configure device signing, open `ios/App/App.xcworkspace` in Xcode.
 
 ### Grant permissions
 
