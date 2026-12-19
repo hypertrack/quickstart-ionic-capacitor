@@ -27,7 +27,7 @@
     "hypertrack-sdk-ionic-capacitor": "4.4.0"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^17.0.7",
+    "@angular-devkit/build-angular": "^22.3.2",
     "@angular/cli": "^17.3.11",
     "@capacitor/cli": "^7.0.0",
     "@ionic/angular-toolkit": "^10.0.0"
